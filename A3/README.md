@@ -107,13 +107,9 @@ Then scan the QR code with **Expo Go** on your Android phone.
 
 ## 📸 Screenshots
 
-| Home | Menu | Details |
-|---|---|---|
-| <img src="screenshots/1-home.png" width="220"> | <img src="screenshots/2-menu.png" width="220"> | <img src="screenshots/3-details.png" width="220"> |
-
-| Order & Booking | My Account | Loyalty Points | Info / Contact |
+| Home | Menu | Order & Booking | My Account |
 |---|---|---|---|
-| <img src="screenshots/4-order.png" width="200"> | <img src="screenshots/5-account.png" width="200"> | <img src="screenshots/5b-loyalty.png" width="200"> | <img src="screenshots/6-info.png" width="200"> |
+| <img src="../A4/screenshots/app/app-home.png" width="200"> | <img src="../A4/screenshots/app/app-menu.png" width="200"> | <img src="../A4/screenshots/app/app-order.png" width="200"> | <img src="../A4/screenshots/app/app-account.png" width="200"> |
 
 ---
 
