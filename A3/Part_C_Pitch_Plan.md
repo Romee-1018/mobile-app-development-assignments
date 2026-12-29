@@ -3,7 +3,7 @@
 **From:** Roman Uddin, student at Abasyn University Islamabad Campus (AUIC)
 **To:** Owner, Family Restaurant (name withheld)
 **Date:** December 2026
-**My work:** GitHub [FILL: link] · Freelance profile [FILL: link]
+**My work:** GitHub https://github.com/Romee-1018 · Freelance profile https://www.freelancer.com/u/romik37
 
 ## 1. Where your restaurant is today
 Customers come in person, call, or message on WhatsApp to order. Your Google rating is excellent (high), but some reviews say people waited 40 minutes or more at busy times and that service was slow. When the hall is full, some families leave and go somewhere else.

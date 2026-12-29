@@ -126,7 +126,7 @@ Then scan the QR code with **Expo Go** on your Android phone.
 1. **Placeholder images only** — `PlaceholderDishVisual` uses colored View + emoji, no real restaurant photos
 2. **Demo branding** — App name shown as *"Family Restaurant (name withheld) (Demo)"* and *"Demo App"* tag visible on home screen
 3. **Not on Play Store** — This APK/Expo app is only for class demonstration
-4. **New pinned GitHub repo** — *[FILL: your GitHub repo link]*
+4. **New pinned GitHub repo** — https://github.com/Romee-1018/family-restaurant-app
 5. **Expo link / APK for the teacher** — *[FILL: Expo link or APK link]*
 
 > This is a student demo made for a class assignment. It is not an official app of the restaurant and is not published on any app store. All images are placeholders.
